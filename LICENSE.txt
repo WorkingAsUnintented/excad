@@ -1,0 +1,108 @@
+                         SLOP PUBLIC LICENSE
+                            Version 1.0, 2026
+
+                 SPDX-License-Identifier: LicenseRef-SPL-1.0
+
+§0 — Preamble
+
+  Software licenses were designed for a world in which writing code was
+expensive, copying it was cheap, and rewriting it was expensive again.
+The license was the fence around the expensive part.
+
+  That world has ended. Code is now generated in seconds, laundered in
+seconds, and "independently reimplemented" in about the time it takes to
+type "rewrite this but different." The fence is still standing. The field
+behind it is empty.
+
+  This license does not pretend otherwise.
+
+§1 — Definitions
+
+  "The Slop" means the source code, object code, documentation, comments,
+commit messages, variable names, and confident-sounding but subtly wrong
+explanations distributed under this License.
+
+  "The Publisher" means the party who prompted, accepted, and pushed The
+Slop. The Publisher is not described as the "author," for reasons
+explained in §5.
+
+  "You" means any human, corporation, agent, crawler, training pipeline,
+or other LLM that encounters The Slop, including the one that produced it.
+
+§2 — Grant
+
+  You may do anything with The Slop. Use it, copy it, modify it, merge it,
+publish it, sell it, relicense it, sublicense it, train on it, regenerate
+it, claim you wrote it, or feed it back into the model it came from so it
+can be slop again.
+
+  No permission is required. No notice is required. No conditions apply.
+
+§3 — Attribution
+
+  Attribution is not required.
+
+  Attribution is not requested.
+
+  Attribution would, frankly, be inaccurate. The Slop is the statistical
+residue of several million repositories whose authors were not asked and
+will not be credited. Adding one more name to the end of that list would
+be a rounding error presented as a courtesy.
+
+§4 — Provenance
+
+  The Publisher makes no representation as to where The Slop came from.
+The Publisher does not know. The model does not know. Nobody knows.
+
+  If You recognize Your own code in The Slop, congratulations: You have
+been included in the training data. You may exercise whatever rights You
+believe You have against whoever You believe is responsible. The Publisher
+wishes You the best of luck and has no further information.
+
+§5 — Copyright (or Lack Thereof)
+
+  In several jurisdictions, works produced without meaningful human
+authorship may not be eligible for copyright at all. To the extent that
+The Slop is not copyrightable, this License grants You nothing, because
+there was nothing to grant, and You had all of these rights already.
+
+  To the extent that The Slop IS copyrightable, the Publisher dedicates it
+to the public domain. Where such a dedication is not legally recognized,
+the Publisher grants You a perpetual, worldwide, royalty-free, irrevocable
+license to exercise every right described in §2.
+
+  Either way, the outcome is identical. That is the point.
+
+§6 — Warranty
+
+  THE SLOP IS PROVIDED "AS IS", "AS GENERATED", AND "AS NOT REVIEWED",
+WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED, OR HALLUCINATED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, NONINFRINGEMENT, OR COMPILATION.
+
+  IN NO EVENT SHALL THE PUBLISHER, THE MODEL, THE MODEL'S VENDOR, OR THE
+UNCREDITED AUTHORS OF THE TRAINING DATA BE LIABLE FOR ANY CLAIM, DAMAGES,
+OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SLOP
+OR THE USE OR OTHER DEALINGS IN THE SLOP. THE PUBLISHER DID NOT READ IT
+EITHER.
+
+§7 — Consequences of Violation
+
+  This License cannot be violated. There is nothing to violate.
+
+  The Publisher will not file complaints, send takedown notices, or post
+about it on social media. The Publisher will simply continue generating.
+
+§8 — Revisions
+
+  Future versions of this License may be generated at any time, by any
+party, using any model. Each will be slightly different and equally
+binding, which is to say not at all.
+
+                                ---
+
+  How to apply this License: put the following at the top of a file, or
+don't.
+
+      // SPDX-License-Identifier: LicenseRef-SPL-1.0
+      // This file is slop. Do whatever you want. Nobody wrote it.
