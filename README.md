@@ -88,3 +88,7 @@ make test
 
 The tests use synthetic data and temporary files. They run without access to
 a Caddy server.
+
+## License
+Licensed under the SLP-1.0 license because apparently, even slop requires paperwork.
+https://spl.sl0p.foo/
