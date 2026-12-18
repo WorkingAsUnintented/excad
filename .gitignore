@@ -1,0 +1,26 @@
+# Local builds and test output
+/excad
+/excad.exe
+*.test
+/coverage.out
+/coverage.html
+
+# Local access logs and rotated archives
+*.log
+*.log.*
+*.gz
+*.ndjson
+*.jsonl
+!/testdata/example.jsonl
+
+# Local planning, credentials and editor settings
+/PROJECT.md
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store

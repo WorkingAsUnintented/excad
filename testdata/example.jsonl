@@ -1,0 +1,6 @@
+{"ts":1736931600,"request":{"client_ip":"192.0.2.10","host":"www.example.org","method":"GET","uri":"/","headers":{"User-Agent":["Mozilla/5.0 (X11; Linux x86_64) Firefox/130.0"],"Sec-Fetch-Mode":["navigate"]}},"status":200,"size":4210,"duration":0.012}
+{"ts":1736931602,"request":{"client_ip":"192.0.2.20","host":"api.example.org","method":"GET","uri":"/health"},"status":200,"size":16,"duration":0.002}
+{"ts":1736931610,"request":{"client_ip":"192.0.2.10","host":"api.example.org","method":"GET","uri":"/search?q=maps","headers":{"Referer":["https://www.example.org/"]}},"status":503,"size":120,"duration":1.25}
+{"ts":1736931615,"request":{"client_ip":"192.0.2.10","host":"api.example.org","method":"GET","uri":"/search?q=books","headers":{"Referer":["https://www.example.org/"]}},"status":503,"size":120,"duration":1.15}
+{"ts":1736931620,"request":{"client_ip":"192.0.2.30","host":"www.example.org","method":"GET","uri":"/legacy","headers":{"User-Agent":["Googlebot/2.1"]}},"status":404,"size":530,"duration":0.008}
+{"ts":1736931670,"request":{"client_ip":"192.0.2.10","host":"api.example.org","method":"GET","uri":"/search?q=maps","headers":{"Referer":["https://www.example.org/"]}},"status":200,"size":910,"duration":0.026}

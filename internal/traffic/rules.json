@@ -1,0 +1,12 @@
+[
+  {"class":"Scanner suspect","reason":"Chemin sensible ou tentative de traversée","path":"(?i)(^|/)(\\.env|\\.git|wp-login\\.php|xmlrpc\\.php|phpmyadmin|cgi-bin|vendor/phpunit)([./]|$)|(?:\\.\\.|%2e%2e)(/|%2f)|/etc/passwd"},
+  {"class":"Scanner suspect","reason":"Outil de scan déclaré","agent":"(?i)nikto|sqlmap|zgrab|nuclei|masscan|nessus"},
+  {"class":"Monitoring","reason":"Sonde de disponibilité déclarée","agent":"(?i)uptimerobot|uptime-kuma|pingdom|statuscake|kube-probe|better uptime|blackbox_exporter|healthchecks"},
+  {"class":"Monitoring","reason":"Requête de santé réussie","method":"^(GET|HEAD)$","path":"^/(healthz?|readyz|livez|actuator/health)/?$","status":"^2"},
+  {"class":"Crawler IA","reason":"Robot IA déclaré","agent":"(?i)gptbot|chatgpt-user|oai-searchbot|claudebot|claude-user|claude-searchbot|anthropic-ai|perplexity(bot|-user)|bytespider|ccbot|amazonbot|meta-externalagent|google-extended"},
+  {"class":"Crawler connu","reason":"Robot d’indexation ou de prévisualisation déclaré","agent":"(?i)googlebot|bingbot|applebot|duckduckbot|yandexbot|baiduspider|petalbot|ahrefsbot|semrushbot|facebookexternalhit|twitterbot|linkedinbot|mj12bot|slackbot"},
+  {"class":"Non identifié","reason":"Automate non reconnu","agent":"(?i)bot|crawler|spider|headless|scrapy|curl/|wget/|python-requests"},
+  {"class":"Humain présumé","reason":"Navigateur avec en-tête Sec-Fetch-Mode","agent":"(?i)mozilla/.+(firefox|chrome|safari|edg)/","fetch":"^(navigate|cors|no-cors|same-origin|websocket)$"},
+  {"class":"Humain présumé","reason":"Navigateur et référent web","agent":"(?i)mozilla/.+(firefox|chrome|safari|edg)/","referer":"^https?://"},
+  {"class":"Humain présumé","reason":"Navigateur demandant une page HTML","agent":"(?i)mozilla/.+(firefox|chrome|safari|edg)/","accept":"(?i)text/html"}
+]
